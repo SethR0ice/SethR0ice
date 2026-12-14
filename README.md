@@ -13,6 +13,7 @@ Backend developer. I build and run everything at **[r0ice.com](https://r0ice.com
 
 | Repo | What it does |
 |---|---|
+| [grade-path](https://github.com/SethR0ice/grade-path) | Reads a Canvas course and lists the fastest assignments to reach a target grade. Strict TypeScript, CLI + MCP server. |
 | [llm-route](https://github.com/SethR0ice/llm-route) | AI provider router: health ranking, fallback, JSON validation, spend and privacy rules. Zero dependencies. On npm: [`npm i llm-route`](https://www.npmjs.com/package/llm-route). |
 | [helix-live-scan](https://github.com/SethR0ice/helix-live-scan) | Checks millions of Twitch channels for live status with a shared rate limit and token refresh. |
 | [free-emote-maker](https://github.com/SethR0ice/free-emote-maker) | In-browser Twitch emote maker with edge-aware background removal. |
